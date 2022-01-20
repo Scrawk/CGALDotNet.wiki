@@ -8,11 +8,11 @@ maybe loss when parsing data back and forth to CGAL's exact representation may a
 
 Below is a example of creating a polygon using exact a representation.
 
-'''
+```
 var points = new Point2d[count];
 
 var polygon = new Polygon2<EEK>();
 polygon.SetPoints(points);
-'''
+```
 
 See the CGAL [home page](https://www.cgal.org/exact.html) on the exact computation paradigm.
