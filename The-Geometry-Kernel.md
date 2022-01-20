@@ -21,7 +21,7 @@ Polygon2<EEK> polygon;
 
 if(Polygon2.TryCreate<EEK>(out polygon))
 {
-   //The polygons was created with the EEK kernel.
+   //The polygon was created with the EEK kernel.
 }
 else
 {
