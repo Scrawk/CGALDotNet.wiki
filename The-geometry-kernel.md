@@ -36,5 +36,7 @@ Objects also offer a function to convert from one kernel to the other.
 var eik_polygon = eek_polygon.Convert<EIK>();
 ```
 
+For more information see CGALs page on [number types\(https://doc.cgal.org/latest/Number_types/index.html.)
+
  
 
