@@ -1,10 +1,10 @@
 
-CGAL stands for computational geometric algorithm library and offers a range algorithms from Triangulations, Voronoi diagrams, Boolean operations on polygons and polyhedra, point set processing, arrangements of curves, surface and volume mesh generation, geometry processing, alpha shapes, convex hull algorithms, shape reconstruction and much more.
+CGAL stands for computational geometric algorithm library and offers a range of algorithms from Triangulations, Voronoi diagrams, Boolean operations on polygons and polyhedra, point set processing, arrangements of curves, surface and volume mesh generation, geometry processing, alpha shapes, convex hull algorithms, shape reconstruction and much more.
 
 Computation geometry algorithm's often suffer from precision issues which can produce invalid results. CGAL offers a solution to this by providing numbers with exact representation which can represent any number with no loss in precision. This exact representation is highly optimized but there is a trade off in performance. CGAL also offers a inexact number representation using double precision when performance is need over exact results. 
 
 CGALDotNet is a C# wrapper around the C++ CGAL and provides convenient access to CGAL but does have some limitations. CGALDotNet provides a range of geometric structs such as points, vectors, boxes, circles and more to pass data to CGAL. These C# structs are limited to double precision so some precision
-maybe loss when parsing data back and forth to CGAL's exact representation may accrue.
+maybe loss when parsing data back and forth to CGAL's exact representation.
 
 Below is a example of creating a polygon using a exact representation.
 
