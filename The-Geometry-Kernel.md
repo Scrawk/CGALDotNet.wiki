@@ -19,7 +19,7 @@ If unsure if a kernel is supported when creating a object you can use the TryCre
 ```
 Polygon2<EEK> polygon;
 
-if(Polygon2.TryCreate<EEK>(out polygon))
+if(Polygon2.TryCreate(out polygon))
 {
    //The polygon was created with the EEK kernel.
 }
