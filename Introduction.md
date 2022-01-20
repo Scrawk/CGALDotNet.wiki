@@ -6,4 +6,13 @@ Computation geometry algorithm's often suffer from precision issues which can pr
 CGALDotNet is a C# wrapper around the C++ CGAL and provides convenient access to CGAL but does have some limitations. CGALDotNet provides a range of geometric structs such as points, vectors, boxes, circles and more to pass data to CGAL. These C# structs are limited to double precision so some precision
 maybe loss when parsing data back and forth to CGAL's exact representation may accrue.
 
+Below is a example of creating a polygon using exact a representation.
+
+'''
+var points = new Point2d[count];
+
+var polygon = new Polygon2<EEK>();
+polygon.SetPoints(points);
+'''
+
 See the CGAL [home page](https://www.cgal.org/exact.html) on the exact computation paradigm.
