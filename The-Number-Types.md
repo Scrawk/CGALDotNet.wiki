@@ -13,7 +13,7 @@ EEK_SQRT2, EEK_KTH_ROOT, EEK_ROOT_OF
 
 While the EEK kernel offers variable precision it can not represent infinite numbers like the square root of two. These last 3 kernels support algorithms requiring roots. These kernel are only needed for certain algorithm's like those using circular geometry. As such they are not implemented for all algorithms and may throw a exception if a objects is created with one of these kernels when it is not supported. 
 
-Most Objects also offer a function to convert from one kernel to the other.
+Most objects also offer a function to convert from one kernel to the other.
 
 ```
 //Convert EEK polygon to a EIK polygon.
