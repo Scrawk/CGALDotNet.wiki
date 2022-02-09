@@ -5,8 +5,6 @@ CGALDotNet provides a number of Numerics such as vectors, matrices and points to
 
 The following is a example a point transformation.
 
-‘’’
-
 //create a new point.
 var point = new Point3d(1, 2, 3);
 
@@ -15,8 +13,6 @@ var matrix = Matrix4d4.Translation(new Point3d(0, 0, 1);
 
 //transform the point.
 var newPoint = matrix * point;
-
-‘’’
 
 The CGALDotNetGeomtry project is seperate from CGALDotNet and can be used as a stand alone project under the MIT license.
 
