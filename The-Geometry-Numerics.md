@@ -16,5 +16,5 @@ var matrix = Matrix4d4.Translation(new Point3d(0, 0, 1);
 var newPoint = matrix * point;
 ```
 
-The (CGALDotNetGeomtry project)[https://github.com/Scrawk/CGALDotNetGeometry] is separate from CGALDotNet and can be used as a stand alone project under the MIT license.
+The [CGALDotNetGeomtry project](https://github.com/Scrawk/CGALDotNetGeometry) is separate from CGALDotNet and can be used as a stand alone project under the MIT license.
 
