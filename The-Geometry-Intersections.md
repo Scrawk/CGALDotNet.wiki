@@ -1,6 +1,6 @@
 This page refers to the functions found on the [CGALIntersection static class](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Geometry/CGALIntersections_Shapes.cs) found in the CGALDOtNet.Geometry namespace.
 
-This static class provides intersection functions between all the basic geometry class in CGAL. This [intersection matrix](https://doc.cgal.org/latest/Kernel_23/group__intersection__linear__grp.html) can be found here.
+This static class provides intersection functions between all the basic geometry classes in CGAL. The [intersection matrix](https://doc.cgal.org/latest/Kernel_23/group__intersection__linear__grp.html) can be found here.
 
 The class also provides the DoIntersect, Intersection and SqrDistance function.
 
