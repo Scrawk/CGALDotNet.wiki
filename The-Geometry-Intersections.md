@@ -4,8 +4,9 @@ This static class provides intersection functions between all the basic geometry
 
 The class also provides the DoIntersect, Intersection and SqrDistance function.
 
-For example.
+For intersections it is recommended to use the EEK kernel due to precision issues.
 
+```
 var box = new Box<EEK>(min, max);
 
 var tri = new Triangle<EEK>(a, b, c);
@@ -18,6 +19,7 @@ if(CGALIntersection.DoIntersect(box, tri))
    //This is the actual intersection result as a polygon.
    var polygon = PolygonFactory<EEK>.CreateBox(result.Box);
 }
+```
 
-![This is an image](https://github.com/Scrawk/CGALDotNet/blob/master/Media/CGALIntersections.png)
+![IntersectionResult](https://github.com/Scrawk/CGALDotNet/blob/master/Media/CGALIntersections.png)
 
