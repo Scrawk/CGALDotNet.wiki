@@ -1,0 +1,1 @@
+This page refers to the CGALObject class found in the CGALDotNet namespace.
