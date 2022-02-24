@@ -19,6 +19,7 @@ if(CGALIntersection.DoIntersect(box, tri))
    //This is the actual intersection result as a polygon.
    var polygon = PolygonFactory<EEK>.CreateBox(result.Box);
 }
+
 ```
 
 ![IntersectionResult](https://github.com/Scrawk/CGALDotNet/blob/master/Media/CGALIntersections.png)
