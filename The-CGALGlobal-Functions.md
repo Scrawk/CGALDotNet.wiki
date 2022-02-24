@@ -1,4 +1,4 @@
-This page refers to the functions found in the CGALGlobal static class found in the CGALDotNet namespace.
+This page refers to the functions found in the [CGALGlobal static class](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/CGALGlobal.cs) found in the CGALDotNet namespace.
 
 The CGALGlobal static class contains a number of utility functions that maybe helpful. You can find the CGAL version and Eigen version numbers here like so.
 
