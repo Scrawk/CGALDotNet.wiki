@@ -1,0 +1,1 @@
+This page refers to the functions found in the CGALGlobal static class found n the CGALDotNet namespace.
