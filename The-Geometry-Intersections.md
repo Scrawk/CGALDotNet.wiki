@@ -1,1 +1,1 @@
-This page refers to the functions found on the CGALIntersection static class found in the CGALDOtNet.Geometry namespace.
+This page refers to the functions found on the [CGALIntersection static class](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Geometry/CGALIntersections_Shapes.cs) found in the CGALDOtNet.Geometry namespace.
