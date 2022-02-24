@@ -1,0 +1,1 @@
+This page refers to the functions found on the CGALIntersection static class found in the CGALDOtNet.Geometry namespace.
