@@ -5,7 +5,7 @@
 
 - [The CGAL Numbers types.](https://github.com/Scrawk/CGALDotNet/wiki/The-Number-Types)
 
-- The CGAL Object.
+- [The CGAL Object.](https://github.com/Scrawk/CGALDotNet/wiki/The-CGALObject)
 
 - The CGAL Global Functions.
 
