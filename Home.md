@@ -3,7 +3,7 @@
 
 - [Introduction.](https://github.com/Scrawk/CGALDotNet/wiki/Introduction)
 
-- [The CGAL Numbers types.](https://github.com/Scrawk/CGALDotNet/wiki/The-CGALObject)
+- [The CGAL Numbers types.](https://github.com/Scrawk/CGALDotNet/wiki/The-Number-Types)
 
 - The CGAL Object.
 
