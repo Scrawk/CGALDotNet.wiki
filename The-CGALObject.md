@@ -22,11 +22,6 @@ Once the object is disposed its pointer memory is cleared and if the object is u
 A Print function is also provided as a means to print to the console any relevant information about the object.
 
 ```
-/// <summary>
-/// Print some information about the object.
-/// </summary>
-public override string ToString()
-{
-    return String.Format("[CGALObject: Ptr={0}, IsDiposed={1}]", Ptr.ToInt64(), IsDisposed);
-} 
+// print some information about the object.
+polygon.Print();
 ```
