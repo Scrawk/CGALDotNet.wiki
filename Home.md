@@ -7,7 +7,7 @@
 
 - [The CGAL Object.](https://github.com/Scrawk/CGALDotNet/wiki/The-CGALObject)
 
-- The CGAL Global Functions.
+- [The CGAL Global Functions.](https://github.com/Scrawk/CGALDotNet/wiki/The-CGALGlobal-Functions)
 
 # The Geometry Kernel.
 
