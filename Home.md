@@ -13,7 +13,7 @@
 
 - [The Geometry Numerics.](https://github.com/Scrawk/CGALDotNet/wiki/The-Geometry-Numerics)
 
-- The Geometry Shapes.
+- [The Geometry Shapes.](https://github.com/Scrawk/CGALDotNet/wiki/The-Geometry-Shapes)
 
 - The Geometry Objects.
 
