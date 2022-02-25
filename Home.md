@@ -17,4 +17,4 @@
 
 - The Geometry Objects.
 
-- The Geometry Intersections.
+- [The Geometry Intersections.](https://github.com/Scrawk/CGALDotNet/wiki/The-Geometry-Intersections)
