@@ -1,1 +1,1 @@
-Init
+This page refers to the objects found in the polygon namespace.
