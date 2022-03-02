@@ -1,6 +1,6 @@
 This page refers to the objects found in the polygon namespace.
 
-Polygons are a core feature of cgal many ways of constructing them are provided.
+Polygons are a core feature of cgal and there are many ways of constructing them.
 
 A number of factory methods are provided.
 
@@ -28,7 +28,7 @@ var eek_poly = eik_poly.Convert<EEK>();
 
 ```
 
-The polygon object also contains some helpful utility functions. These are often part of a larger suit of algorithms and which will be covered.
+The polygon object also contains some helpful utility functions. These are often part of a larger suit of algorithms which will be covered in their own sections.
 
 A few examples are as follows.
 
