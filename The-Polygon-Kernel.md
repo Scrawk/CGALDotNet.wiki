@@ -17,3 +17,7 @@ if(poly.IsSimple && poly.IsCCW)
     //do something 
 }
 
+Certain algorithms will only work with certain kernels. The polygon can be converted like so.
+
+var eek_poly = eik_poly.Convert<EEK>();
+
