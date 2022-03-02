@@ -27,3 +27,23 @@ Certain algorithms will only work with certain kernels. The polygon can be conve
 var eek_poly = eik_poly.Convert<EEK>();
 
 ```
+
+The polygon object also contains some helpful utility functions. These are often part of a larger suit of algorithms and which will be covered.
+
+A few examples are as follows.
+
+```
+//create a polygon from some points.
+var poly = new Polygon2<EEK>(points);
+
+//simplify the polygon with a threshold.
+poly.Simpliy(0.5);
+
+//find the intersection with a second polygon.
+var poly3 = poly.Intersection(poly2);
+
+//triangulate the polygon.
+poly.Triangulate(indices);
+```
+
+
