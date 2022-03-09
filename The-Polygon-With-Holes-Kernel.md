@@ -48,5 +48,25 @@ var poly3 = poly.Intersection(poly2);
 poly.Triangulate(indices);
 ```
 
+Add below a image of a Koch star used for debugging and created like so.
+
+```
+//Create the star polygon that will be the boundary.
+var koch = PolygonFactory<EIK>.KochStar(30, 3);
+
+//Create a circle for the hole.
+var hole = PolygonFactory<EIK>.CreateCircle(5, 32);
+
+//Make hole cw.
+hole.Reverse();
+
+//Create the PolygonWithHole from the start and circle
+var pwh = new PolygonWithHoles2<EIK>(koch);
+pwh.AddHole(hole);
+
+```
+
+![KockStar](https://github.com/Scrawk/CGALDotNet/blob/master/Media/KockStar.jpg)
+
 
 
