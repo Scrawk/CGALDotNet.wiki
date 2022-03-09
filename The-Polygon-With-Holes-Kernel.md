@@ -12,7 +12,6 @@ var pwh = new PolygonWithHoles2<EIK>(boundaryPoints);
 //Create a hole polygon.
 var hole = new Polygon2<EIK>(holePoints);
 
-
 //if unsure hole is valid this utility function can be used to check.
 if(PolygonWithHoles2.IsValidHole(pwh, hole))
 {
