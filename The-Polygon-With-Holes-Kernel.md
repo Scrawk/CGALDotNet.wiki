@@ -1,7 +1,7 @@
 
 To create a polygon with a hole in CGAL a [PolygonWithHoles2](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonWithHoles2.cs) object must be created which consists a counter clockwise polygon for the boundary and any number of clockwise polygons for holes. 
 
-Hole must be contained in the boundary and not intersect any other holes in the polygon.
+Holes must be contained in the boundary and not intersect any other holes in the polygon.
 
 A polygon with holes can be created like so.
 
