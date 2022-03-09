@@ -1,6 +1,5 @@
-This page refers to the objects found in the polygon namespace.
 
-Polygons are a core feature of cgal and there are many ways of constructing them.
+[Polygons](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/Polygon2.cs) are a core feature of cgal and there are many ways of constructing them.
 
 A number of factory methods are provided.
 
