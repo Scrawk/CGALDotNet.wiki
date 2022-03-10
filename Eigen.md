@@ -42,3 +42,24 @@ var x = A.ColPivHouseholderQr(b1);
 
 ```
 
+And finally the eigen values and vectors can be found as follows.
+
+```
+
+//Create a matrix.
+var m = new EigenMatrix(1, 2, 2, 3);
+
+//Try and find the matrices eigen values and vector.
+if (m.EigenValuesAndVectors(out EigenColumnVector values, out EigenMatrix vectors))
+{
+    //The eigen values and vector have been found.
+    values.Print();
+    vectors.Print();
+}
+else
+{
+    //Failed to find eigen values and vectors
+}
+
+```
+
