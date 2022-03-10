@@ -24,3 +24,7 @@
 - [The Polygon Kernel.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-Kernel)
 
 - [The Polygon With Holes Kernel.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-With-Holes-Kernel)
+
+- [The Polygon Boolean Kernel.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-Boolean-Kernel)
+
+- [The Polygon Minkowski Kernel.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-Minkowski-Kernel)
