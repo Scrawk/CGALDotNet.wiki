@@ -22,7 +22,7 @@ v = v * m;
 
 ```
 
-A linear systems can be solved ass follows.
+A linear systems can be solved as follows.
 
 Eigen provides a range of methods to use for linear systems and more information can be found [here](https://eigen.tuxfamily.org/dox/group__TutorialLinearAlgebra.html).
 
