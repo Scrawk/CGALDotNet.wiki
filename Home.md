@@ -21,9 +21,9 @@
 
 # The Polygon Kernel.
 
-- [The Polygon Kernel.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-Kernel)
+- [The Polygon Object.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-Kernel)
 
-- [The Polygon With Holes Kernel.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-With-Holes-Kernel)
+- [The Polygon With Holes Object.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-With-Holes-Kernel)
 
 - [Polygon Boolean.](https://github.com/Scrawk/CGALDotNet/wiki/The-Polygon-Boolean-Kernel)
 
