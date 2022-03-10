@@ -1,1 +1,50 @@
-init
+
+CGAL provides [polygon offset](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonOffset2.cs) on polygons and polygons with holes.
+
+This is provided through the PolygonOffset2 class of which a static instance can be used as follows.
+
+```
+
+//Create a polygon to offset.
+var poly = new Polygon2<EIK>(points);
+
+//Get the instance to the offset algorithm.
+var instance = PolygonOffset2<EIK>.Instance;
+
+//If you know the input is good then checking 
+//can be disabled which can increase perform.
+//instance.CheckInput = false;
+
+//The amount to offset.
+double amount = 0.5;
+
+//Create in interior offest.
+var interior = new List<Polygon2<EIK>>();
+instance.CreateInteriorOffset(poly, amount, interior);
+
+for(int i = 0; i < interior.Count; i++)
+    interior[i].Print();
+
+//Create the exterior offset.
+var exterior = new List<Polygon2<EIK>>();
+instance.CreateExteriorOffset(poly, amount, exterior);
+
+for(int i = 0; i < exterior.Count; i++)
+    exterior[i].Print();
+
+```
+
+The PolygonOffset algorithm also provides methods to extract the polygons skeleton as follows.
+
+```
+//Get the instance to the offset algorithm.
+var instance = PolygonOffset2<EIK>.Instance;
+
+//The skeleton is return as a array of segments.
+var skeleton = new List<Segment2d>();
+instance.CreateInteriorSkeleton(Polygon, false, skeleton);
+
+```
+
+
+
