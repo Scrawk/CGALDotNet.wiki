@@ -1,4 +1,4 @@
-CGAL provides [Minkowski sum](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonMinkowski.cs) on polygons and polygons with holes. The Minkowski sum is used to create navigation areas for path finding.
+CGAL provides the [Minkowski sum](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonMinkowski.cs) on polygons and polygons with holes. The Minkowski sum is used to create navigation areas for path finding.
 
 This is provided through the PolygonMinkowski class of which a static instance can be used as follows.
 
@@ -24,27 +24,9 @@ var sum =  instance.Sum(poly, shape);
 A decomposition strategy can also be provided.
 
 ```
-/// <summary>
-/// Decomposition strategy for polygons.
-/// </summary>
-public enum MINKOWSKI_DECOMPOSITION
-{
-        SMALL_SIDE_ANGLE_BISECTOR,
-        OPTIMAL_CONVEX,
-        HERTEL_MEHLHORN_CONVEX,
-        GREENE_CONVEX,
-        VERTICAL,
-        TRIANGULATION
-}
+var decom = MINKOWSKI_DECOMPOSITION.TRIANGULATION;
 
-/// <summary>
-/// Decomposition strategy for polygons with holes.
-/// </summary>
-public enum MINKOWSKI_DECOMPOSITION_PWH
-{
-        VERTICAL,
-        TRIANGULATION
-}
+var sum =  instance.Sum(decom, poly, shape);
 
 ```
 
