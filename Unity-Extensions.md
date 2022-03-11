@@ -9,10 +9,13 @@ Some examples are as follows.
 //These extension methods need the numeric namespace.
 using CGALDotNetGeometry.Numerics;
 
+//Create a CGALDotNet point.
 var point1 = new Point3d();
 
+//Convert it to a unity vector.
 var vector = point1.ToUnityVector3();
 
+//And back to a CGALDotNet point.
 var point2 = point1.ToCGALPoint3();
 
 ```
