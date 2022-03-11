@@ -22,6 +22,8 @@ var point2 = point1.ToCGALPoint3();
 
 Similar methods can be found for arrays of points and vectors and some shapes like rays and boxes.
 
+Methods to convert polygons to game objects can also be found.
+
 ```
 //These extension methods need the polygon namespace.
 using CGALDotNetGeometry.Polygons;
