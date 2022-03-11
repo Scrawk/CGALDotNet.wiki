@@ -34,7 +34,7 @@ for(int i = 0; i < exterior.Count; i++)
 
 ```
 
-Below is a image of the exterior offset of the Kock start.
+Below is a image of the exterior offset of the Koch start.
 
 ![PolygonOffset](https://github.com/Scrawk/CGALDotNet/blob/master/Media/ExteriorOffset.png)
 
@@ -50,7 +50,7 @@ instance.CreateInteriorSkeleton(Polygon, false, skeleton);
 
 ```
 
-Below is a image of the skeleton of the Kock star.
+Below is a image of the skeleton of the Koch star.
 
 ![PolygonSkeleton](https://github.com/Scrawk/CGALDotNet/blob/master/Media/OffsetSkeleton.png)
 
