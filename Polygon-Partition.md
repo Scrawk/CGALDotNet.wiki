@@ -42,9 +42,9 @@ The algorithm also provides a way to check if the  polygon is [y-monotonic](http
 var polygon = PolygonFactory<EIK>.KochStar(30, 3);
 
 //Get the instance object.
-var instance = PolygonPartition2<EIK>.Instance
+var instance = PolygonPartition2<EIK>.Instance;
 
-if(instance.Is_Y_Monotone(polygon)
+if(instance.Is_Y_Monotone(polygon))
 {
    //do something.
 }
