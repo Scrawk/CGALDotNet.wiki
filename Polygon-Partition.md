@@ -33,3 +33,27 @@ var results = new List<Polygon2<EIK>>();
 instance.Partition(method, polygon, results);
 
 ```
+
+The algorithm also provides a way to check if the  polygon is [y-monotonic](https://en.wikipedia.org/wiki/Monotone_polygon). This is important for line sweep algorithms.
+
+```
+
+//Create a polygon.
+var polygon = PolygonFactory<EIK>.KochStar(30, 3);
+
+//Get the instance object.
+var instance = PolygonPartition2<EIK>.Instance
+
+if(instance.Is_Y_Monotone(polygon)
+{
+   //do something.
+}
+
+```
+
+Below is a image of the koch star being partitioned. 
+
+![PolygonPartition](https://github.com/Scrawk/CGALDotNet/blob/master/Media/PolygonPartition.png)
+
+
+
