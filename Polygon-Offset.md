@@ -6,7 +6,7 @@ This is provided through the PolygonOffset2 class of which a static instance can
 ```
 
 //Create a polygon to offset.
-var poly = new Polygon2<EIK>(points);
+var poly = PolygonFactory<EIK>.KochStar(30, 3);
 
 //Get the instance to the offset algorithm.
 var instance = PolygonOffset2<EIK>.Instance;
@@ -41,12 +41,15 @@ Below is a image of the exterior offset of the Koch start.
 The PolygonOffset algorithm also provides methods to extract the polygons skeleton as follows.
 
 ```
+//Create a polygon.
+var polygon = PolygonFactory<EIK>.KochStar(30, 3);
+
 //Get the instance to the offset algorithm.
 var instance = PolygonOffset2<EIK>.Instance;
 
 //The skeleton is return as a array of segments.
 var skeleton = new List<Segment2d>();
-instance.CreateInteriorSkeleton(Polygon, false, skeleton);
+instance.CreateInteriorSkeleton(polygon, false, skeleton);
 
 ```
 
