@@ -16,4 +16,5 @@ var simplifiedPolygon = instance.Simplify(polygon, Param);
 ```
 Below is a image of the kock start being simplifed.
 
+![PolygonSimplification](https://github.com/Scrawk/CGALDotNet/blob/master/Media/PolygonSimplifcation.png)
 
