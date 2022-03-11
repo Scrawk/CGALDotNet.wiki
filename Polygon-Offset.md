@@ -29,7 +29,8 @@ for(int i = 0; i < interior.Count; i++)
 var exterior = new List<Polygon2<EIK>>();
 instance.CreateExteriorOffset(poly, amount, exterior);
 
-for(int i = 0; i < exterior.Count; i++)
+//The first polygon is the bounding box so ignore.
+for(int i = 1; i < exterior.Count; i++)
     exterior[i].Print();
 
 ```
