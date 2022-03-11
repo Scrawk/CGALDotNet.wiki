@@ -1,4 +1,4 @@
-CGAL provides the [polygon partion](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonOffset2.cs) algorithm for polygons and polygons with holes. This can be used to break the polygon down in convex pieces.
+CGAL provides the [polygon partion](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonOffset2.cs) algorithm for polygons and polygons with holes. This can be used to break the polygon down into convex pieces.
 
 This is provided through the PolygonPartition2 class of which a static instance can be used as follows.
 
