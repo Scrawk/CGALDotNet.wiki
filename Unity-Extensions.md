@@ -1,5 +1,5 @@
 
-CGALDotNet is designed to be independent of any other projects but since its written in C# Unity is natural fit to work with.
+CGALDotNet is designed to be independent of any other project but since its written in C# Unity is natural fit to work with.
 
 A number of extension methods are provides in the CGALDotNetUnity project to help convert between Unity's objects and CGALDotNet objects.
 
