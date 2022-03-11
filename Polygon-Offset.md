@@ -34,6 +34,8 @@ for(int i = 0; i < exterior.Count; i++)
 
 ```
 
+![PolygonOffset](https://github.com/Scrawk/CGALDotNet/blob/master/Media/MinkowskiSum.png)
+
 The PolygonOffset algorithm also provides methods to extract the polygons skeleton as follows.
 
 ```
