@@ -8,8 +8,8 @@ This is provided through the PolygonBoolean2 class of which a static instance ca
 ```
 
 //Create two polygon to test with.
-var poly1 = new Polygon2(points1);
-var poly2 = new Polygon2(points2);
+var poly1 = new Polygon2<EEK>(points1);
+var poly2 = new Polygon2<EEK>(points2);
 
 //Get the instance object.
 var instance = PolygonBoolean2<EEK>.Instance;
