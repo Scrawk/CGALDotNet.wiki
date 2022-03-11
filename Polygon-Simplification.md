@@ -14,3 +14,6 @@ param.cost = POLYGON_SIMP_COST_FUNC.SQUARE_DIST;
 var simplifiedPolygon = instance.Simplify(polygon, Param);
 
 ```
+Below is a image of the kock start being simplifed.
+
+
