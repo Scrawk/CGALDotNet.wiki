@@ -28,3 +28,11 @@
 - [Polygon Boolean.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Boolean)
 
 - [Polygon Minkowski.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Minkowski)
+
+- [Polygon Offset.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Offset)
+
+- [Polygon Simplification.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Simplification)
+
+- [Polygon Visibility.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Visibility)
+
+
