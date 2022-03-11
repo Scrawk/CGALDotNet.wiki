@@ -1,5 +1,5 @@
 
-CGAL provides [polygon offset](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonOffset2.cs) on polygons and polygons with holes.
+CGAL provides the [polygon offset](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonOffset2.cs) algorithm for polygons and polygons with holes.
 
 This is provided through the PolygonOffset2 class of which a static instance can be used as follows.
 
@@ -34,7 +34,9 @@ for(int i = 0; i < exterior.Count; i++)
 
 ```
 
-![PolygonOffset](https://github.com/Scrawk/CGALDotNet/blob/master/Media/MinkowskiSum.png)
+Below is a image of the exterior offset of the Kock start.
+
+![PolygonOffset](https://github.com/Scrawk/CGALDotNet/blob/master/Media/ExteriorOffset.png)
 
 The PolygonOffset algorithm also provides methods to extract the polygons skeleton as follows.
 
@@ -47,6 +49,10 @@ var skeleton = new List<Segment2d>();
 instance.CreateInteriorSkeleton(Polygon, false, skeleton);
 
 ```
+
+Below is a image of the skeleton of the Kock star.
+
+![PolygonSkeleton](https://github.com/Scrawk/CGALDotNet/blob/master/Media/OffsetSkeleton.png.png)
 
 
 
