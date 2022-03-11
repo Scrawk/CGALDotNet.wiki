@@ -4,7 +4,7 @@ This is provided through the PolygonMinkowski class of which a static instance c
 
 ```
 //Create two polygon to test with.
-var poly = new Polygon2(points);
+var poly = new Polygon2<EEK>(points);
 
 //One polygon needs to be the shape for the sum.
 //A simple circle is best.
