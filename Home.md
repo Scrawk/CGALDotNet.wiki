@@ -35,4 +35,5 @@
 
 - [Polygon Visibility.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Visibility)
 
+- [Polygon Partition.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Partition)
 
