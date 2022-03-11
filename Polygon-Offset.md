@@ -18,7 +18,7 @@ var instance = PolygonOffset2<EIK>.Instance;
 //The amount to offset.
 double amount = 0.5;
 
-//Create in interior offest.
+//Create in interior offset.
 var interior = new List<Polygon2<EIK>>();
 instance.CreateInteriorOffset(poly, amount, interior);
 
@@ -52,7 +52,7 @@ instance.CreateInteriorSkeleton(Polygon, false, skeleton);
 
 Below is a image of the skeleton of the Kock star.
 
-![PolygonSkeleton](https://github.com/Scrawk/CGALDotNet/blob/master/Media/OffsetSkeleton.png.png)
+![PolygonSkeleton](https://github.com/Scrawk/CGALDotNet/blob/master/Media/OffsetSkeleton.png)
 
 
 
