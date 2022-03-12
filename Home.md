@@ -39,3 +39,7 @@
 
 - [Polygon Partition.](https://github.com/Scrawk/CGALDotNet/wiki/Polygon-Partition)
 
+# The Triangulation Kernel
+
+- [Triangulation 2D](https://github.com/Scrawk/CGALDotNet/wiki/Triangulations-2D)
+
