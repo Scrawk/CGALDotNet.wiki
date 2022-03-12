@@ -64,7 +64,7 @@ Console.WriteLine("Vertex face index = " + vertex.FaceIndex);
 
 ```
 
-Individual elements can be found with there index as follows.
+Individual elements can be found with their index as follows.
 
 ```
 
@@ -75,7 +75,7 @@ if(tri.GetVertex(index, out TriVertex2 vertex))
 
 ```
 
-The TriVertex2 and TriFace2 structs only refer the elements by there index in the triangulation. These indices can change if the triangulation changes. The data then becomes invalid and will need to be retrieved again. You can check if the triangulation has changed by the build stamp.
+The TriVertex2 and TriFace2 structs only refer to elements by their index in the triangulation. These indices can change if the triangulation changes. The data then becomes invalid and will need to be retrieved again. You can check if the triangulation has changed by the build stamp.
 
 ```
 
