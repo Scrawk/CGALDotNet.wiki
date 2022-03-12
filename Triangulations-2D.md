@@ -101,5 +101,9 @@ if(buildStamp != tri.BuildStamp)
 
 ```
 
+Below is a image a Delaunay triangulation and its Voronoi diagram.
+
+![triangulation](https://github.com/Scrawk/CGALDotNet/blob/master/Media/TriangulationAndVoronoi.png);
+
 
 
