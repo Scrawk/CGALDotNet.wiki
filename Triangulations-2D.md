@@ -1,10 +1,10 @@
 
 CGAL provides a number of 2D triangulations that can be constructed incrementally. The types of triangulations are as follows.
 
-- TRIANGULATION
-- DELAUNAY
-- CONSTRAINED
-- CONSTRAINED_DELAUNAY
+- [TRIANGULATION](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Triangulations/Triangulation2.cs)
+- [DELAUNAY](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Triangulations/DelaunayTriangulation2.cs)
+- [CONSTRAINED](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Triangulations/ConstrainedTriangulation2.cs)
+- [CONSTRAINED_DELAUNAY](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Triangulations/ConstrainedDelaunayTriangulation2.cs)
 
 A triangulation can be constructed as follows.
 
