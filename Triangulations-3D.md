@@ -100,5 +100,35 @@ if(buildStamp != tri.BuildStamp)
 
 ```
 
+The triangle contains vertices and cells that are considered infinite. These surround the triangulation and help in its construction but most likely want to be ignored. You can find out if a vertex or cell is infinite as follows.
 
+ ```
+
+TriVertex3 vertex;
+tri.GetVertex(0, out vertex);
+
+//A vertex is infinite if IsInfinite is true, 
+// its index is -1 and its point has a infinite component.
+
+if(vertex.IsInfinite)
+    Console.WriteLine("Vertex is infinite");
+
+if(vertex.Index == -1)
+    Console.WriteLine("Vertex is infinite");
+
+if(!vertex.Point.IsFinite)
+    Console.WriteLine("Vertex is infinite");
+
+TriCell3 cell;
+tri.GetCell(0, out cell);
+
+//A vertex is infinite if IsInfinite and is true its index is -1.
+
+if(cell.IsInfinite)
+    Console.WriteLine("Cell is infinite");
+
+if(cell.Index == -1)
+    Console.WriteLine("Cell is infinite");
+
+```
 
