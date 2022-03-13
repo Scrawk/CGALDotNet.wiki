@@ -19,7 +19,7 @@ var tri = new Triangulation2<EIK>(points);
 //Insert a point.
 tri.Insert(new Point2d(1,1));
 
-//Print some info about the triagulation.
+//Print some info about the triangulation.
 tri.Print();
 
 ```
