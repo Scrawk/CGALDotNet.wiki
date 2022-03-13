@@ -43,3 +43,5 @@
 
 - [Triangulation 2D](https://github.com/Scrawk/CGALDotNet/wiki/Triangulations-2D)
 
+- [Triangulation 3D](https://github.com/Scrawk/CGALDotNet/wiki/Triangulations-3D) 
+
