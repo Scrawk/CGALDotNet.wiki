@@ -100,7 +100,7 @@ if(buildStamp != tri.BuildStamp)
 
 ```
 
-The triangle contains vertices and cells that are considered infinite. These surround the triangulation and help in its construction but most likely want to be ignored. You can find out if a vertex or cell is infinite as follows.
+The triangle contains vertices and cells that are considered infinite. These surround the triangulation and help in its construction but you most likely want to be ignored. You can find out if a vertex or cell is infinite as follows.
 
  ```
 
