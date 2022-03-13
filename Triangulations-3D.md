@@ -52,7 +52,7 @@ tri.GetCells(faces, cells.Length);
 var vertex = vertices[0];
 Console.WriteLine("Vertex index = " + vertex.Index);
 Console.WriteLine("Vertex point = " + vertex.Point);
-Console.WriteLine("Vertex face index = " + vertex.FaceIndex);
+Console.WriteLine("Vertex cell index = " + vertex.CellIndex);
 
 var cell = cells[0];
 Console.WriteLine("Cell index = " + cell.Index);
