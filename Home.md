@@ -45,3 +45,9 @@
 
 - [Triangulation 3D](https://github.com/Scrawk/CGALDotNet/wiki/Triangulations-3D) 
 
+# The Arrangements Kernel
+
+- [Arrangements 2D](https://github.com/Scrawk/CGALDotNet/wiki/Arrangements-2D)
+
+- [Sweep Line 2D](https://github.com/Scrawk/CGALDotNet/wiki/Sweep-Line-2D) 
+
