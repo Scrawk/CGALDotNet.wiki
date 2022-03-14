@@ -29,5 +29,7 @@ var points = instance.ComputeIntersectionPoints(segments, segments.Length);
 
 ```
 
+![SweepLinew]()
+
 
 
