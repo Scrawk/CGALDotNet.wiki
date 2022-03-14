@@ -1,7 +1,7 @@
 
 CGAL provides [boolean operations](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polygons/PolygonBoolean2.cs) on polygons and polygons with holes 
 
-**Note - For boolean operations its is recommended to use the EEK kernel. Precision maybe a issue if the EIK kernel is used.**
+**Note - For boolean operations it is recommended to use the EEK kernel. Precision maybe a issue if the EIK kernel is used.**
 
 This is provided through the PolygonBoolean2 class of which a static instance can be used as follows.
 
