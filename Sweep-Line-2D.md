@@ -29,7 +29,7 @@ var points = instance.ComputeIntersectionPoints(segments, segments.Length);
 
 ```
 
-Below is a image of the intersection segments.
+Below is a image of the intersecting segments.
 
 ![SweepLinew](https://github.com/Scrawk/CGALDotNet/blob/master/Media/SweepLine.png)
 
