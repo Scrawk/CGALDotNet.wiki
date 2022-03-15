@@ -1,7 +1,7 @@
 
 CGAL provides a [polyhedron3](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polyhedra/Polyhedron3.cs) mesh that can have polygonal faces. This mesh is based on a [DCEL data structure](https://doc.cgal.org/latest/HalfedgeDS/index.html#Chapter_Halfedge_Data_Structures) and allows for editing of the mesh by splitting/merging of faces and edges.
 
-The following shows how to create a polyhedron3 mesh. The mesh default's to tringles when a int array is used for the indices. 
+The following shows how to create a polyhedron3 mesh. The mesh default's to triangles when a int array is used for the indices. 
 
 ```
 
