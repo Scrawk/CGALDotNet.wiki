@@ -23,6 +23,8 @@ var mesh = new Polyhedron3<EIK>(points, indices);
 
 ```
 
+
+
 Factory methods are also provided that can create a variety of meshes. Here we create a cube that has quad faces instead of triangles.
 
 ```
@@ -35,6 +37,30 @@ var mesh = PolyhedronFactory<EIK>.CreateCube(1, allowQuads);
 
 ```
 
+Other polygons can be created in the mesh by using the PolygonalIndices object that supports triangles up to hexagons. A mixture of polygons is allowed.
 
+```
 
+//Create the object that holds the indices
+var indices = new PolygonalIndices();
+
+//quads indices is null so create.
+indices.quads = new int[]
+{
+    0, 1, 2, 3
+};
+
+//Create the points for a single quad
+var points = new Point3d[]
+{
+    new Point3d(0, 0, 0),
+    new Point3d(1, 0, 0),
+    new Point3d(1, 1, 0),
+    new Point3d(0, 1, 0)
+};
+
+//Create he mesh.
+var mesh = new Polyhedron3<EIK>(points, indices);
+
+```
 
