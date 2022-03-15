@@ -81,6 +81,8 @@ mesh.Spilt(meshes);
 //Add much more...
 
 ```
+Below is image of some of the meshes produced by the PolyhedronFactory object. 
 
+![Meshes](https://github.com/Scrawk/CGALDotNet/blob/master/Media/PolyhedronMeshes.png)
 
 
