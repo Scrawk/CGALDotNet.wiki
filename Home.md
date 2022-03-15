@@ -49,5 +49,9 @@
 
 - [Arrangements 2D](https://github.com/Scrawk/CGALDotNet/wiki/Arrangements-2D)
 
-- [Sweep Line 2D](https://github.com/Scrawk/CGALDotNet/wiki/Sweep-Line-2D) 
+- [Sweep Line 2D](https://github.com/Scrawk/CGALDotNet/wiki/Sweep-Line-2D)
+
+# The Polyhedra Kernel
+
+- [Polyhedra3 Mesh](https://github.com/Scrawk/CGALDotNet/wiki/Polyhedron3-Mesh)
 
