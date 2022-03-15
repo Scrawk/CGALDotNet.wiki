@@ -59,8 +59,31 @@ var points = new Point3d[]
     new Point3d(0, 1, 0)
 };
 
-//Create he mesh.
+//Create the mesh.
 var mesh = new Polyhedron3<EIK>(points, indices);
 
 ```
+
+Once create the mesh provides a variety of functions to edit the mesh.
+
+```
+
+//subdive the mesh twice.
+mesh.Subdive(2);
+
+//Simplify the mesh by removing %50 of the points.
+mesh.Simplify(0.5);
+
+//Refine by adding new points.
+mesh.Refine();
+
+//If the has unconnected components the split them
+var meshes = new List<Polyhedron3<K>>();
+mesh.Spilt(meshes);
+
+//Add much more...
+
+```
+
+
 
