@@ -1,7 +1,7 @@
 
-CGAL provides a polyhedron3 mesh that can have polygonal faces. This mesh is based on a DCEL data structure and allows for editing of the mesh by splitting/merging of faces and edges.
+CGAL provides a [polyhedron3](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Polyhedra/Polyhedron3.cs) mesh that can have polygonal faces. This mesh is based on a [DCEL data structure](https://doc.cgal.org/latest/HalfedgeDS/index.html#Chapter_Halfedge_Data_Structures) and allows for editing of the mesh by splitting/merging of faces and edges.
 
-The following shows how to create a polyhedron3 mesh. The mesh default's to tringles when a int array id used for the indices. 
+The following shows how to create a polyhedron3 mesh. The mesh default's to tringles when a int array is used for the indices. 
 
 ```
 
@@ -22,9 +22,6 @@ var points = new Point3d[3]
 var mesh = new Polyhedron3<EIK>(points, indices);
 
 ```
-
-
-
 Factory methods are also provided that can create a variety of meshes. Here we create a cube that has quad faces instead of triangles.
 
 ```
@@ -64,7 +61,7 @@ var mesh = new Polyhedron3<EIK>(points, indices);
 
 ```
 
-Once create the mesh provides a variety of functions to edit the mesh.
+Once created the mesh provides a variety of functions to edit the mesh.
 
 ```
 
