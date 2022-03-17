@@ -82,6 +82,8 @@ A list of the helper classes and their functions is as follows.
 
 Below is image of mesh slicer.
 
+![IntersectionResult](https://github.com/Scrawk/CGALDotNet/blob/master/Media/CGALIntersections.png)
+
 
 
 
