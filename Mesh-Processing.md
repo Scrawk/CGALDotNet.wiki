@@ -34,51 +34,51 @@ A list of the helper classes and their functions is as follows.
 
 [MeshProcessingFeatures](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingFeatures.cs)
 
-DetectSharpEdges
-EdgeLengthMinMaxAvg
-FaceAreaMinMaxAvg
-SharpEdgesSegmentation
+* DetectSharpEdges
+* EdgeLengthMinMaxAvg
+* FaceAreaMinMaxAvg
+* SharpEdgesSegmentation
 
 [MeshProcessingLocate](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingLocate.cs)
 
-RandomLocationOnMesh
-LocateFace
-ClosestFace
+* RandomLocationOnMesh
+* LocateFace
+* ClosestFace
 
 [MeshProcessingMeshing](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingMeshing.cs)
 
-Extrude
-Fair
-Refine
-IsotropicRemeshing
-RandomPerturbation
-SmoothMeshByAngle
-SplitLongEdges
-TriangulateFace
-TriangulateFaces
+* Extrude
+* Fair
+* Refine
+* IsotropicRemeshing
+* RandomPerturbation
+* SmoothMeshByAngle
+* SplitLongEdges
+* TriangulateFace
+* TriangulateFaces
 
 [MeshProcessingOrientation](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingOrientation.cs)
 
-DoesBoundAVolume
-IsOutwardOriented
-Orient
-OrientToBoundAVolume
-ReverseFaceOrientations
+* DoesBoundAVolume
+* IsOutwardOriented
+* Orient
+* OrientToBoundAVolume
+* ReverseFaceOrientations
 
 [MeshProcessingRepair](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingRepair.cs)
 
-DegenerateEdgeCount
-DegenerateTriangleCount
-NeedleTriangleCount
-NonManifoldVertexCount
-RepairPolygonSoup
-StitchBoundaryCycles
-StitchBorders
-RemoveIsolatedVertices
+* DegenerateEdgeCount
+* DegenerateTriangleCount
+* NeedleTriangleCount
+* NonManifoldVertexCount
+* RepairPolygonSoup
+* StitchBoundaryCycles
+* StitchBorders
+* RemoveIsolatedVertices
 
 [MeshProcessingSlicer](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingSlicer.cs)
 
-Slice
+* Slice
 
 
 
