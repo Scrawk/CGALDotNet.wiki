@@ -80,6 +80,8 @@ A list of the helper classes and their functions is as follows.
 
 * Slice
 
+Below is image of mesh slicer.
+
 
 
 
