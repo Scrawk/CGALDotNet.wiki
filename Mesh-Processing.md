@@ -18,19 +18,19 @@ instance.ReverseFaceOrientations(mesh);
 
 A list of the helper classes and their functions is as follows.
 
-[**MeshProcessingBoolean**](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingBoolean.cs)
+[MeshProcessingBoolean](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingBoolean.cs)
 
--Union
--Difference
--Intersection
+* Union
+* Difference
+* Intersection
 
-[**MeshProcessingConnections**](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingConnections.cs)
+[MeshProcessingConnections](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingConnections.cs)
 
--UnconnectedComponents
--ConnectedFaces
--SplitUnconnectedComponents
--KeepLargeComponents
--KeepLargestComponents
+* UnconnectedComponents
+* ConnectedFaces
+* SplitUnconnectedComponents
+* KeepLargeComponents
+* KeepLargestComponents
 
 [MeshProcessingFeatures](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingFeatures.cs)
 
