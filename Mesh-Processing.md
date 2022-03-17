@@ -18,13 +18,13 @@ instance.ReverseFaceOrientations(mesh);
 
 A list of the helper classes and their functions is as follows.
 
-MeshProcessingBoolean
+[MeshProcessingBoolean](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingBoolean.cs)
 
 Union
 Difference
 Intersection
 
-MeshProcessingConnections
+[MeshProcessingConnections](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingConnections.cs)
 
 UnconnectedComponents
 ConnectedFaces
@@ -32,38 +32,53 @@ SplitUnconnectedComponents
 KeepLargeComponents
 KeepLargestComponents
 
-MeshProcessingFeatures
+[MeshProcessingFeatures](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingFeatures.cs)
 
 DetectSharpEdges
 EdgeLengthMinMaxAvg
 FaceAreaMinMaxAvg
 SharpEdgesSegmentation
 
-MeshProcessingLocate
+[MeshProcessingLocate](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingLocate.cs)
 
 RandomLocationOnMesh
 LocateFace
 ClosestFace
 
-MeshProcessingMeshing
+[MeshProcessingMeshing](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingMeshing.cs)
 
-        Extrude
+Extrude
+Fair
+Refine
+IsotropicRemeshing
+RandomPerturbation
+SmoothMeshByAngle
+SplitLongEdges
+TriangulateFace
+TriangulateFaces
 
-        Fair
+[MeshProcessingOrientation](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingOrientation.cs)
 
-        Refine
+DoesBoundAVolume
+IsOutwardOriented
+Orient
+OrientToBoundAVolume
+ReverseFaceOrientations
 
-        IsotropicRemeshing
+[MeshProcessingRepair](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingRepair.cs)
 
-        RandomPerturbation
+DegenerateEdgeCount
+DegenerateTriangleCount
+NeedleTriangleCount
+NonManifoldVertexCount
+RepairPolygonSoup
+StitchBoundaryCycles
+StitchBorders
+RemoveIsolatedVertices
 
-        SmoothMeshByAngle
+[MeshProcessingSlicer](https://github.com/Scrawk/CGALDotNet/blob/master/CGALDotNet/Processing/MeshProcessingSlicer.cs)
 
-        SplitLongEdges
-    
-        TriangulateFace
- 
-        TriangulateFaces
+Slice
 
 
 
