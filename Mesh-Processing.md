@@ -80,6 +80,10 @@ A list of the helper classes and their functions is as follows.
 
 * Slice
 
+Below is a image of the slicer applied to the bunny mesh.
+
+!{slicer](https://github.com/Scrawk/CGALDotNet/blob/master/Media/slicedBunnys.png)
+
 Below is image of a mesh being remeshed with the isotropic mesher.
 
 ![remesh](https://github.com/Scrawk/CGALDotNet/blob/master/Media/Remesh.png)
